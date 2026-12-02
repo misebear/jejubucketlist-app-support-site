@@ -38,3 +38,4 @@ Production Android app features and support pages.
 - 톡픽 - 싫은 말 끄고 필요한 톡만: https://misebear.github.io/jejubucketlist-app-support-site/apps/tokpick/
 - 해적룰렛 STAB!: https://misebear.github.io/jejubucketlist-app-support-site/apps/stab/
 - 헬스스택 - 보충제 루틴 기록: https://misebear.github.io/jejubucketlist-app-support-site/apps/healthstack/
+- Simple Compass / 심플 나침반: https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/ (한국어: https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/ko/)
