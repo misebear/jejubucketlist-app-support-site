@@ -10,3 +10,15 @@ https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/n
 https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/id/
 https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/zh-hans/
 https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/zh-hant/
+https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/watch/
+https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/ko/watch/
+https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/ja/watch/
+https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/de/watch/
+https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/es/watch/
+https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/fr/watch/
+https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/it/watch/
+https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/pt-br/watch/
+https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/nl/watch/
+https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/id/watch/
+https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/zh-hans/watch/
+https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/zh-hant/watch/

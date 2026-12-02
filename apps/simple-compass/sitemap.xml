@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns:video="http://www.google.com/schemas/sitemap-video/1.1" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/</loc>
   </url>
@@ -35,5 +35,125 @@
   </url>
   <url>
     <loc>https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/zh-hant/</loc>
+  </url>
+  <url>
+    <loc>https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/watch/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/media/bearing-en.jpg</video:thumbnail_loc>
+      <video:title>Compass bearings on Android: from 80° to 110°</video:title>
+      <video:description>Your compass reads 80° and the trail runs at 110°. Turn right 30°. See the target, map, tilted dial and night skin on a Galaxy Note10.</video:description>
+      <video:content_loc>https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/media/bearing-en.mp4</video:content_loc>
+      <video:duration>20</video:duration>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/ko/watch/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/media/bearing-ko.jpg</video:thumbnail_loc>
+      <video:title>나침반 방위각 읽는 법 | 80°에서 110°로 돌기</video:title>
+      <video:description>현재 방위가 80°이고 길이 110° 방향이라면 오른쪽으로 30° 도세요. 갤럭시 노트10 화면으로 목표 방위와 지도, 기울인 다이얼, 야간 스킨을 살펴봅니다.</video:description>
+      <video:content_loc>https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/media/bearing-ko.mp4</video:content_loc>
+      <video:duration>20</video:duration>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/ja/watch/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/media/bearing-ja.jpg</video:thumbnail_loc>
+      <video:title>コンパスの方位角の読み方｜80°から110°に向くには</video:title>
+      <video:description>現在の方位が80°で、道が延びる方角が110°なら、右に30°回ります。Galaxy Note10の画面で目標方位、地図、傾けた文字盤、夜間の表示を確認できます。</video:description>
+      <video:content_loc>https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/media/bearing-ja.mp4</video:content_loc>
+      <video:duration>20</video:duration>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/de/watch/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/media/bearing-de.jpg</video:thumbnail_loc>
+      <video:title>Kompass auf Android ablesen: von 80° auf 110°</video:title>
+      <video:description>Dein Kompass zeigt 80°, der Weg verläuft auf 110°. Dreh dich 30° nach rechts. Auf dem Galaxy Note10 siehst du den Zielkurs, die Karte, das geneigte Zifferblatt und die Nachtansicht.</video:description>
+      <video:content_loc>https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/media/bearing-de.mp4</video:content_loc>
+      <video:duration>20</video:duration>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/es/watch/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/media/bearing-es.jpg</video:thumbnail_loc>
+      <video:title>Cómo leer el rumbo en Android: de 80° a 110°</video:title>
+      <video:description>Si la brújula marca 80° y el sendero sigue un rumbo de 110°, gira 30° a la derecha. Mira el objetivo, el mapa, la esfera inclinada y el diseño nocturno en un Galaxy Note10.</video:description>
+      <video:content_loc>https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/media/bearing-es.mp4</video:content_loc>
+      <video:duration>20</video:duration>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/fr/watch/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/media/bearing-fr.jpg</video:thumbnail_loc>
+      <video:title>Lire un cap sur Android : passer de 80° à 110°</video:title>
+      <video:description>La boussole indique 80° et le sentier suit un cap de 110° ? Tournez de 30° à droite. Retrouvez le cap cible, la carte, le cadran incliné et le mode nuit sur un Galaxy Note10.</video:description>
+      <video:content_loc>https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/media/bearing-fr.mp4</video:content_loc>
+      <video:duration>20</video:duration>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/it/watch/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/media/bearing-it.jpg</video:thumbnail_loc>
+      <video:title>Come leggere la bussola su Android: da 80° a 110°</video:title>
+      <video:description>La bussola segna 80° e il sentiero prosegue a 110°? Ruota di 30° a destra. Guarda la direzione impostata, la mappa, il quadrante inclinato e il tema notturno su un Galaxy Note10.</video:description>
+      <video:content_loc>https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/media/bearing-it.mp4</video:content_loc>
+      <video:duration>20</video:duration>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/pt-br/watch/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/media/bearing-pt-BR.jpg</video:thumbnail_loc>
+      <video:title>Como ler a bússola no Android: de 80° a 110°</video:title>
+      <video:description>A bússola marca 80° e a trilha segue a 110°? Gire 30° para a direita. Veja o rumo definido, o mapa, o mostrador inclinado e o visual noturno em um Galaxy Note10.</video:description>
+      <video:content_loc>https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/media/bearing-pt-BR.mp4</video:content_loc>
+      <video:duration>20</video:duration>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/nl/watch/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/media/bearing-nl.jpg</video:thumbnail_loc>
+      <video:title>Een kompas op Android aflezen: van 80° naar 110°</video:title>
+      <video:description>Je kompas wijst 80° aan en het pad loopt op 110°. Draai dan 30° naar rechts. Bekijk de doelkoers, de kaart, de gekantelde kompasroos en de nachtweergave op een Galaxy Note10.</video:description>
+      <video:content_loc>https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/media/bearing-nl.mp4</video:content_loc>
+      <video:duration>20</video:duration>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/id/watch/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/media/bearing-id.jpg</video:thumbnail_loc>
+      <video:title>Cara membaca arah kompas di Android: dari 80° ke 110°</video:title>
+      <video:description>Kompas menunjukkan 80° dan jalur yang dituju berada di arah 110°? Putar 30° ke kanan. Lihat arah target, peta, kompas saat ponsel dimiringkan, dan tampilan malam di Galaxy Note10.</video:description>
+      <video:content_loc>https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/media/bearing-id.mp4</video:content_loc>
+      <video:duration>20</video:duration>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/zh-hans/watch/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/media/bearing-zh-Hans.jpg</video:thumbnail_loc>
+      <video:title>安卓指南针怎么看方位角：从 80° 转到 110°</video:title>
+      <video:description>指南针显示 80°，而小路朝向 110°，向右转 30° 即可。通过 Galaxy Note10 的实机画面，查看目标方位、地图、倾斜的表盘和夜间皮肤。</video:description>
+      <video:content_loc>https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/media/bearing-zh-Hans.mp4</video:content_loc>
+      <video:duration>20</video:duration>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/zh-hant/watch/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/media/bearing-zh-Hant.jpg</video:thumbnail_loc>
+      <video:title>Android 指南針怎麼看方位角：從 80° 轉到 110°</video:title>
+      <video:description>指南針顯示 80°，步道朝向 110°，向右轉 30° 即可。透過 Galaxy Note10 的實機畫面，查看目標方位、地圖、傾斜的錶盤與夜間外觀。</video:description>
+      <video:content_loc>https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/media/bearing-zh-Hant.mp4</video:content_loc>
+      <video:duration>20</video:duration>
+    </video:video>
   </url>
 </urlset>
