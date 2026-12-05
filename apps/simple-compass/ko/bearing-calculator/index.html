@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>방위각 계산기 · 심플 나침반</title>
+<meta name="description" content="현재 바라보는 방향과 목표 방위각을 입력하세요. 어느 쪽으로 몇 도 돌면 되는지, 반대 방향의 방위각은 얼마인지 확인할 수 있습니다.">
+<link rel="canonical" href="https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/ko/bearing-calculator/">
+<link rel="alternate" hreflang="en" href="https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/bearing-calculator/">
+<link rel="alternate" hreflang="ko" href="https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/ko/bearing-calculator/">
+<link rel="alternate" hreflang="ja" href="https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/ja/bearing-calculator/">
+<link rel="alternate" hreflang="de" href="https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/de/bearing-calculator/">
+<link rel="alternate" hreflang="es" href="https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/es/bearing-calculator/">
+<link rel="alternate" hreflang="fr" href="https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/fr/bearing-calculator/">
+<link rel="alternate" hreflang="it" href="https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/it/bearing-calculator/">
+<link rel="alternate" hreflang="pt-BR" href="https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/pt-br/bearing-calculator/">
+<link rel="alternate" hreflang="nl" href="https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/nl/bearing-calculator/">
+<link rel="alternate" hreflang="id" href="https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/id/bearing-calculator/">
+<link rel="alternate" hreflang="zh-Hans" href="https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/zh-hans/bearing-calculator/">
+<link rel="alternate" hreflang="zh-Hant" href="https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/zh-hant/bearing-calculator/">
+<link rel="alternate" hreflang="x-default" href="https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/bearing-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/ko/bearing-calculator/">
+<meta property="og:title" content="방위각 계산기 · 심플 나침반">
+<meta property="og:description" content="현재 바라보는 방향과 목표 방위각을 입력하세요. 어느 쪽으로 몇 도 돌면 되는지, 반대 방향의 방위각은 얼마인지 확인할 수 있습니다.">
+<meta property="og:image" content="https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/media/share-ko.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../media/icon.png">
+<link rel="stylesheet" href="../../site.css">
+<link rel="stylesheet" href="../../bearing-calculator/calculator.css">
+<script type="application/json" id="calc-copy">{"right": "오른쪽으로", "left": "왼쪽으로", "aligned": "목표 방향과 일치", "either": "어느 쪽이든", "copied": "링크를 복사했습니다", "manual": "아래 링크를 복사하세요"}</script>
+<script src="../../bearing-calculator/calculator.js" defer></script>
+</head>
+<body>
+<header class="wrap header"><a class="brand" href="https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/ko/"><img src="../../media/icon.png" width="36" height="36" alt="">심플 나침반</a><details class="languages"><summary>언어 · 한국어</summary><nav aria-label="언어"><a href="https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/bearing-calculator/" hreflang="en" lang="en">English</a><a href="https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/ko/bearing-calculator/" hreflang="ko" lang="ko" aria-current="page">한국어</a><a href="https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/ja/bearing-calculator/" hreflang="ja" lang="ja">日本語</a><a href="https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/de/bearing-calculator/" hreflang="de" lang="de">Deutsch</a><a href="https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/es/bearing-calculator/" hreflang="es" lang="es">Español</a><a href="https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/fr/bearing-calculator/" hreflang="fr" lang="fr">Français</a><a href="https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/it/bearing-calculator/" hreflang="it" lang="it">Italiano</a><a href="https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/pt-br/bearing-calculator/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/nl/bearing-calculator/" hreflang="nl" lang="nl">Nederlands</a><a href="https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/id/bearing-calculator/" hreflang="id" lang="id">Bahasa Indonesia</a><a href="https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/zh-hans/bearing-calculator/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/zh-hant/bearing-calculator/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></nav></details></header>
+<main class="wrap calc-main"><section class="calculator" aria-labelledby="title">
+<h1 id="title">방위각 계산기</h1>
+<p class="calc-intro">현재 바라보는 방향과 목표 방위각을 입력하세요. 어느 쪽으로 몇 도 돌면 되는지, 반대 방향의 방위각은 얼마인지 확인할 수 있습니다.</p>
+<div class="instrument">
+<div class="dial-panel" aria-hidden="true"><div class="dial">
+<span class="degree north">0°</span><span class="degree east">90°</span><span class="degree south">180°</span><span class="degree west">270°</span>
+<span class="needle current" style="--angle:350deg"></span><span class="needle target" style="--angle:10deg"></span><span class="pivot"></span>
+</div></div>
+<div class="controls">
+<div class="inputs">
+<label><span><i class="pin current" aria-hidden="true"></i>현재 방위각</span><span class="field"><input type="text" inputmode="decimal" value="350" spellcheck="false" aria-describedby="calc-error" disabled><span aria-hidden="true">°</span></span></label>
+<label><span><i class="pin target" aria-hidden="true"></i>목표 방위각</span><span class="field"><input type="text" inputmode="decimal" value="10" spellcheck="false" aria-describedby="calc-error" disabled><span aria-hidden="true">°</span></span></label>
+</div>
+<p id="calc-error" class="calc-error" role="status" hidden>0부터 360까지 소수 첫째 자리 이내로 입력하세요.</p>
+<dl class="readouts" aria-live="polite" aria-atomic="true">
+<div><dt>최단 회전</dt><dd><strong id="turn">20°</strong><span id="direction">오른쪽으로</span></dd></div>
+<div><dt>목표의 역방위각</dt><dd><strong id="back">190°</strong></dd></div>
+</dl>
+<div class="share-row"><button id="share" type="button" disabled>이 계산 공유</button>
+<p role="status" id="share-status"></p><input type="text" class="share-link" id="share-link" aria-label="아래 링크를 복사하세요" hidden readonly></div>
+<noscript>편집과 공유에는 자바스크립트가 필요합니다.</noscript>
+</div></div>
+<div class="calc-end"><div><h2>역방위각이란?</h2><p>목표 방향에서 정확히 반대쪽을 가리키는 각도입니다. 목표 방위각에 180°를 더하고, 360° 이상이면 360°를 빼세요. 두 입력값은 같은 북쪽 기준을 사용하세요.</p></div>
+<a class="button" href="https://play.google.com/store/apps/details?id=com.bodeum.compass&amp;hl=ko-KR&amp;utm_source=bearing_calculator&amp;utm_medium=referral&amp;utm_campaign=simple_compass_global&amp;utm_content=ko&amp;referrer=utm_source%3Dbearing_calculator%26utm_medium%3Dreferral%26utm_campaign%3Dsimple_compass_global%26utm_content%3Dko">Android에서 심플 나침반 사용하기</a></div>
+</section></main>
+<footer class="wrap foot"><a href="https://misebear.github.io/jejubucketlist-app-support-site/">JejuBucketList</a><nav><a href="https://misebear.github.io/simple-compass/privacy/">개인정보처리방침</a><a href="mailto:db0192a@gmail.com">문의</a></nav></footer>
+</body></html>

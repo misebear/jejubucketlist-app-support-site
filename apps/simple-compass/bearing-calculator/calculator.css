@@ -1,0 +1,57 @@
+.calc-main { padding-block: clamp(24px, 5vw, 64px); }
+.calculator { max-width: 970px; margin: auto; }
+.calculator h1 { margin: 0; font-size: clamp(2.05rem, 5vw, 4rem); line-height: 1.08; letter-spacing: -.035em; overflow-wrap: anywhere; text-wrap: balance; }
+.calc-intro { color: var(--muted); max-width: 62ch; margin: 12px 0 26px; }
+.instrument { background: #eaf0ed; border: 1px solid #becdc6; border-radius: 16px; overflow: hidden; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.dial-panel { display: grid; place-items: center; padding: 26px; background: #20383d; color: #edf3ea; }
+.dial { position: relative; isolation: isolate; width: min(100%, 310px); aspect-ratio: 1; border-radius: 50%; background: #29464b; border: 2px solid #9cb3aa; }
+.dial::before, .dial::after { content: ""; position: absolute; border-radius: 50%; }
+.dial::before { inset: 5%; background: repeating-conic-gradient(from -.45deg, #c8d9cf 0 .9deg, transparent .9deg 10deg); }
+.dial::after { inset: 8.5%; background: #29464b; border: 1px solid #627e7a; z-index: 0; }
+.degree { position: absolute; z-index: 1; font: 600 clamp(10px, 1.5vw, 14px)/1 system-ui, sans-serif; }
+.north { top: 11%; left: 50%; transform: translateX(-50%); }
+.east { right: 10%; top: 50%; transform: translateY(-50%); }
+.south { bottom: 11%; left: 50%; transform: translateX(-50%); }
+.west { left: 10%; top: 50%; transform: translateY(-50%); }
+.needle { position: absolute; z-index: 2; inset: 0; transform: rotate(var(--angle)); }
+.needle::before { content: ""; position: absolute; left: 50%; bottom: 50%; transform: translateX(-50%); width: 7%; height: 32%; clip-path: polygon(50% 0, 100% 94%, 50% 100%, 0 94%); background: #ffb476; }
+.needle.target::before { width: 3.4%; height: 42%; background: #a8e3d4; clip-path: polygon(50% 0, 100% 13%, 68% 13%, 68% 100%, 32% 100%, 32% 13%, 0 13%); }
+.pivot { position: absolute; z-index: 3; width: 7%; aspect-ratio: 1; left: 50%; top: 50%; transform: translate(-50%, -50%); background: #f2efe4; border: 3px solid #385257; border-radius: 50%; }
+.controls { padding: clamp(18px, 3.4vw, 38px); display: grid; align-content: center; gap: 18px; }
+.inputs, .readouts { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 12px; }
+.inputs label, .readouts dt { font-weight: 650; font-size: .87rem; line-height: 1.35; }
+.inputs label { display: flex; flex-direction: column; justify-content: space-between; gap: 7px; }
+.field { display: flex; align-items: baseline; border: 1px solid #889e96; background: var(--paper); border-radius: 6px; padding: 4px 11px; }
+.field:focus-within { outline: 3px solid #174f88; outline-offset: 2px; }
+.field input { border: 0; background: transparent; color: var(--ink); font: 650 1.55rem/1.45 system-ui,sans-serif; width: 100%; min-width: 0; padding: 1px 0; outline: none; }
+.pin { display: inline-block; width: 10px; height: 10px; margin-inline-end: 6px; }
+.pin.current { background: #9e4c20; transform: rotate(45deg); }
+.pin.target { border-radius: 50%; background: #13705e; }
+.readouts { margin: 0; border-top: 1px solid #b9cac2; padding-top: 15px; }
+.readouts dd { margin: 3px 0 0; }
+.readouts strong { display: block; font: 700 clamp(1.9rem, 4vw, 3rem)/1.15 system-ui,sans-serif; font-variant-numeric: tabular-nums; }
+.readouts span { font-size: .91rem; }
+.share-row button { cursor: pointer; background: white; color: var(--ink); border: 1px solid #8da09b; border-radius: 6px; padding: 10px 14px; font: 600 .91rem/1.4 system-ui,sans-serif; }
+.share-row button:focus-visible, .share-link:focus-visible { outline: 3px solid #174f88; outline-offset: 3px; }
+.share-row button:disabled { opacity: .5; cursor: default; }
+.share-row :is(p,input) { margin: 6px 0 0; }
+.share-row p:empty { display:none; }
+.share-link { width:100%; }
+.calc-error { margin: 0; color: #812b23; }
+.calc-end { margin-top: 27px; display:flex; justify-content:space-between; align-items:center; gap: 30px; }
+.calc-end h2 { margin: 0; font-size: 1.35rem; }
+.calc-end p { margin: 5px 0; color: var(--muted); max-width: 54ch; }
+.calc-end .button { text-align: center; flex-shrink: 0; }
+@media (max-width: 720px) {
+ .instrument { grid-template-columns: 1fr; }
+ .dial-panel { padding: 15px; }
+ .dial { width: min(51%, 195px); }
+ .calc-end { display:block; }
+ .controls { gap: 14px; }
+ .calc-main .button { max-width:100%; }
+}
+@media (max-width: 380px) {
+ .calc-main, .header, .foot { width: calc(100% - 28px); }
+ .inputs, .readouts { gap: 8px; }
+ .header { flex-wrap:wrap; }
+}

@@ -156,4 +156,46 @@
       <video:duration>20</video:duration>
     </video:video>
   </url>
+  <url><loc>https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/bearing-calculator/</loc></url>
+  <url><loc>https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/ko/bearing-calculator/</loc></url>
+  <url><loc>https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/ja/bearing-calculator/</loc></url>
+  <url><loc>https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/de/bearing-calculator/</loc></url>
+  <url><loc>https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/es/bearing-calculator/</loc></url>
+  <url><loc>https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/fr/bearing-calculator/</loc></url>
+  <url><loc>https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/it/bearing-calculator/</loc></url>
+  <url><loc>https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/pt-br/bearing-calculator/</loc></url>
+  <url><loc>https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/nl/bearing-calculator/</loc></url>
+  <url><loc>https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/id/bearing-calculator/</loc></url>
+  <url><loc>https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/zh-hans/bearing-calculator/</loc></url>
+  <url><loc>https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/zh-hant/bearing-calculator/</loc></url>
+  <url>
+    <loc>https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/night-dial/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/night-dial/media/295-en.jpg</video:thumbnail_loc>
+      <video:title>295°. Closer to west or north?</video:title>
+      <video:description>How close is 295° to west? Read a real Android compass in night mode, then check the angle on a degree scale.</video:description>
+      <video:content_loc>https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/night-dial/media/295-en.mp4</video:content_loc>
+      <video:duration>13</video:duration>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/night-dial/ko/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/night-dial/media/295-ko.jpg</video:thumbnail_loc>
+      <video:title>295°는 서쪽과 북쪽 중 어디에 더 가까울까요?</video:title>
+      <video:description>야간 모드의 실제 안드로이드 나침반으로 295°가 어느 방향인지 확인하고 눈금에서 정서쪽과의 각도를 읽어 보세요.</video:description>
+      <video:content_loc>https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/night-dial/media/295-ko.mp4</video:content_loc>
+      <video:duration>13</video:duration>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/night-dial/ja/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/night-dial/media/295-ja.jpg</video:thumbnail_loc>
+      <video:title>295°は西と北、どちらに近い？</video:title>
+      <video:description>Androidのコンパスをダーク表示にして、295°はどの方角なのか、真西と何度離れているのかを目盛りで確かめられます。</video:description>
+      <video:content_loc>https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/night-dial/media/295-ja.mp4</video:content_loc>
+      <video:duration>13</video:duration>
+    </video:video>
+  </url>
 </urlset>

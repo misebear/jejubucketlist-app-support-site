@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>方位角計算ツール · シンプルコンパス</title>
+<meta name="description" content="現在の方位と目標方位を入力すると、どちらに何度回せばよいか、反対方向の方位角はいくつかがわかります。">
+<link rel="canonical" href="https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/ja/bearing-calculator/">
+<link rel="alternate" hreflang="en" href="https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/bearing-calculator/">
+<link rel="alternate" hreflang="ko" href="https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/ko/bearing-calculator/">
+<link rel="alternate" hreflang="ja" href="https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/ja/bearing-calculator/">
+<link rel="alternate" hreflang="de" href="https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/de/bearing-calculator/">
+<link rel="alternate" hreflang="es" href="https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/es/bearing-calculator/">
+<link rel="alternate" hreflang="fr" href="https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/fr/bearing-calculator/">
+<link rel="alternate" hreflang="it" href="https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/it/bearing-calculator/">
+<link rel="alternate" hreflang="pt-BR" href="https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/pt-br/bearing-calculator/">
+<link rel="alternate" hreflang="nl" href="https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/nl/bearing-calculator/">
+<link rel="alternate" hreflang="id" href="https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/id/bearing-calculator/">
+<link rel="alternate" hreflang="zh-Hans" href="https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/zh-hans/bearing-calculator/">
+<link rel="alternate" hreflang="zh-Hant" href="https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/zh-hant/bearing-calculator/">
+<link rel="alternate" hreflang="x-default" href="https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/bearing-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/ja/bearing-calculator/">
+<meta property="og:title" content="方位角計算ツール · シンプルコンパス">
+<meta property="og:description" content="現在の方位と目標方位を入力すると、どちらに何度回せばよいか、反対方向の方位角はいくつかがわかります。">
+<meta property="og:image" content="https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/media/share-ja.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../media/icon.png">
+<link rel="stylesheet" href="../../site.css">
+<link rel="stylesheet" href="../../bearing-calculator/calculator.css">
+<script type="application/json" id="calc-copy">{"right": "右へ", "left": "左へ", "aligned": "目標と一致", "either": "左右どちらでも", "copied": "リンクをコピーしました", "manual": "下のリンクをコピーしてください"}</script>
+<script src="../../bearing-calculator/calculator.js" defer></script>
+</head>
+<body>
+<header class="wrap header"><a class="brand" href="https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/ja/"><img src="../../media/icon.png" width="36" height="36" alt="">シンプルコンパス</a><details class="languages"><summary>言語 · 日本語</summary><nav aria-label="言語"><a href="https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/bearing-calculator/" hreflang="en" lang="en">English</a><a href="https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/ko/bearing-calculator/" hreflang="ko" lang="ko">한국어</a><a href="https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/ja/bearing-calculator/" hreflang="ja" lang="ja" aria-current="page">日本語</a><a href="https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/de/bearing-calculator/" hreflang="de" lang="de">Deutsch</a><a href="https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/es/bearing-calculator/" hreflang="es" lang="es">Español</a><a href="https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/fr/bearing-calculator/" hreflang="fr" lang="fr">Français</a><a href="https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/it/bearing-calculator/" hreflang="it" lang="it">Italiano</a><a href="https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/pt-br/bearing-calculator/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/nl/bearing-calculator/" hreflang="nl" lang="nl">Nederlands</a><a href="https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/id/bearing-calculator/" hreflang="id" lang="id">Bahasa Indonesia</a><a href="https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/zh-hans/bearing-calculator/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/zh-hant/bearing-calculator/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></nav></details></header>
+<main class="wrap calc-main"><section class="calculator" aria-labelledby="title">
+<h1 id="title">方位角計算ツール</h1>
+<p class="calc-intro">現在の方位と目標方位を入力すると、どちらに何度回せばよいか、反対方向の方位角はいくつかがわかります。</p>
+<div class="instrument">
+<div class="dial-panel" aria-hidden="true"><div class="dial">
+<span class="degree north">0°</span><span class="degree east">90°</span><span class="degree south">180°</span><span class="degree west">270°</span>
+<span class="needle current" style="--angle:350deg"></span><span class="needle target" style="--angle:10deg"></span><span class="pivot"></span>
+</div></div>
+<div class="controls">
+<div class="inputs">
+<label><span><i class="pin current" aria-hidden="true"></i>現在の方位角</span><span class="field"><input type="text" inputmode="decimal" value="350" spellcheck="false" aria-describedby="calc-error" disabled><span aria-hidden="true">°</span></span></label>
+<label><span><i class="pin target" aria-hidden="true"></i>目標方位角</span><span class="field"><input type="text" inputmode="decimal" value="10" spellcheck="false" aria-describedby="calc-error" disabled><span aria-hidden="true">°</span></span></label>
+</div>
+<p id="calc-error" class="calc-error" role="status" hidden>0〜360の数値を小数第1位までで入力してください。</p>
+<dl class="readouts" aria-live="polite" aria-atomic="true">
+<div><dt>最短の回転角</dt><dd><strong id="turn">20°</strong><span id="direction">右へ</span></dd></div>
+<div><dt>目標の逆方位角</dt><dd><strong id="back">190°</strong></dd></div>
+</dl>
+<div class="share-row"><button id="share" type="button" disabled>この計算結果を共有</button>
+<p role="status" id="share-status"></p><input type="text" class="share-link" id="share-link" aria-label="下のリンクをコピーしてください" hidden readonly></div>
+<noscript>編集と共有にはJavaScriptが必要です。</noscript>
+</div></div>
+<div class="calc-end"><div><h2>逆方位角とは</h2><p>目標のちょうど反対側を指す方位角です。目標方位角に180°を足し、360°以上なら360°を引きます。どちらの数値も同じ北の基準で入力してください。</p></div>
+<a class="button" href="https://play.google.com/store/apps/details?id=com.bodeum.compass&amp;hl=ja-JP&amp;utm_source=bearing_calculator&amp;utm_medium=referral&amp;utm_campaign=simple_compass_global&amp;utm_content=ja&amp;referrer=utm_source%3Dbearing_calculator%26utm_medium%3Dreferral%26utm_campaign%3Dsimple_compass_global%26utm_content%3Dja">Androidでシンプルコンパスを使う</a></div>
+</section></main>
+<footer class="wrap foot"><a href="https://misebear.github.io/jejubucketlist-app-support-site/">JejuBucketList</a><nav><a href="https://misebear.github.io/simple-compass/privacy/">プライバシー</a><a href="mailto:db0192a@gmail.com">お問い合わせ</a></nav></footer>
+</body></html>
