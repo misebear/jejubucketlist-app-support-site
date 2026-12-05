@@ -7,3 +7,5 @@ header nav,footer nav{display:flex;gap:1rem;align-items:center;flex-wrap:wrap}.l
 
 .movement{display:grid;grid-template-columns:minmax(15rem,.8fr) minmax(0,1.2fr);gap:clamp(1.5rem,5vw,5rem);align-items:start}.movement .steps{grid-template-columns:1fr}.movie video{width:min(100%,18rem);height:auto;background:#eff3f7;border-radius:.7rem;display:block}
 @media(max-width:700px){.movement{grid-template-columns:1fr}.movie video{max-width:17rem}}
+
+:lang(bn) h1,:lang(bn) h2,:lang(bn) h3,:lang(hi) h1,:lang(hi) h2,:lang(hi) h3{letter-spacing:normal;line-height:1.26}

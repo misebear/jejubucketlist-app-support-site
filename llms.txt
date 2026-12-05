@@ -3,7 +3,7 @@
 Production Android app features and support pages.
 
 - 1분 사주: https://misebear.github.io/jejubucketlist-app-support-site/apps/one-minute-saju/
-- BodyMagic: https://misebear.github.io/jejubucketlist-app-support-site/apps/bodymagic/
+- BodyMagic: https://misebear.github.io/jejubucketlist-app-support-site/apps/bodymagic/ (15 languages; فارسی: https://misebear.github.io/jejubucketlist-app-support-site/apps/bodymagic/fa/, বাংলা: https://misebear.github.io/jejubucketlist-app-support-site/apps/bodymagic/bn/, Filipino: https://misebear.github.io/jejubucketlist-app-support-site/apps/bodymagic/fil/)
 - Daily Scene - AI Story Chat: https://misebear.github.io/jejubucketlist-app-support-site/apps/haruscene/
 - DayMint: https://misebear.github.io/jejubucketlist-app-support-site/apps/daymint/
 - DialFocus: https://misebear.github.io/jejubucketlist-app-support-site/apps/dialfocus/
