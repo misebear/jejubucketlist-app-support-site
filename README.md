@@ -7,7 +7,7 @@
 - `index.html`: 운영 중인 37개 앱 검색·지원 디렉터리
 - `apps/{slug}/index.html`: 앱별 검색·지원 페이지
 - `apps/rss.xml`: 전체 운영 앱 RSS
-- `sitemap.xml`: 검색 대상 63개 URL
+- `sitemap.xml`: 검색 대상 107개 URL
 - `privacy.html`: 개인정보 처리방침
 - `data-deletion.html`: 데이터 삭제 요청 안내
 - `scripts/indexnow-submit.mjs`: sitemap URL IndexNow 제출

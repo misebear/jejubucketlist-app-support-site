@@ -1,0 +1,8 @@
+.locale-menu{position:relative;z-index:10;margin-left:auto;color:#fff8ec;font:600 .875rem/1.4 system-ui,sans-serif}
+.locale-menu summary{cursor:pointer;padding:.65rem .9rem;border:1px solid #665a65;border-radius:.55rem}
+.locale-menu nav{position:absolute;right:0;top:calc(100% + .4rem);background:#201b29;border:1px solid #706477;border-radius:.6rem;padding:.5rem;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.15rem;width:min(20rem,82vw);box-shadow:0 12px 32px #0007}
+.locale-menu a{color:#fff8ec;padding:.56rem;text-decoration:none;white-space:normal}
+.locale-menu [aria-current],.locale-menu a:hover{background:#433442;border-radius:.35rem;color:#ffdc86}
+.locale-menu a:focus-visible,.locale-menu summary:focus-visible{outline:2px solid #ffdc86}
+.stab-film{max-width:37rem;margin:2.5rem auto;text-align:center;color:#c7bdce}
+.stab-film video{display:block;background:#100c18;width:min(100%,23rem);height:auto;aspect-ratio:9/16;margin:0 auto 1rem;border-radius:1rem}
