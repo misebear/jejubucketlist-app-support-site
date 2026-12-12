@@ -33,7 +33,7 @@ Production Android app features and support pages.
 - 찍으면 중국어 - 학습지 OCR 복습: https://misebear.github.io/jejubucketlist-app-support-site/apps/picchina/
 - 쿠팡 검색 - 뜰사이트 상품 AI 진단: https://misebear.github.io/jejubucketlist-app-support-site/apps/tteulsite/
 - 타임 트레이더: https://misebear.github.io/jejubucketlist-app-support-site/apps/time-trader/
-- 텔레프롬프터 - 영상 대본 프롬프터: https://misebear.github.io/jejubucketlist-app-support-site/apps/telegraph/
+- 텔레그래프 - 영상 대본 텔레프롬프터: https://misebear.github.io/jejubucketlist-app-support-site/apps/telegraph/
 - 토닥로그 - 함께 쓰는 반려동물 돌봄 기록: https://misebear.github.io/jejubucketlist-app-support-site/apps/todaklog/
 - 톡픽 - 싫은 말 끄고 필요한 톡만: https://misebear.github.io/jejubucketlist-app-support-site/apps/tokpick/
 - 해적룰렛 STAB!: https://misebear.github.io/jejubucketlist-app-support-site/apps/stab/
