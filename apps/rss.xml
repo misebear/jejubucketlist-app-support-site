@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>JejuBucketList Android 앱</title><link>https://misebear.github.io/jejubucketlist-app-support-site/</link><description>프로덕션 Android 앱 기능과 지원 업데이트</description><item><title>텔레그래프 - 영상 대본 텔레프롬프터</title><link>https://misebear.github.io/jejubucketlist-app-support-site/apps/telegraph/</link><guid isPermaLink="true">https://misebear.github.io/jejubucketlist-app-support-site/apps/telegraph/</guid><pubDate>Sat, 12 Dec 2026 11:30:00 +0900</pubDate><description>대본은 렌즈 옆에. 시선은 카메라에. 유튜브·쇼츠·강의용 대본 스크롤을 웹에서 바로 체험해 보세요.
+<rss version="2.0"><channel><title>JejuBucketList Android 앱</title><link>https://misebear.github.io/jejubucketlist-app-support-site/</link><description>프로덕션 Android 앱 기능과 지원 업데이트</description><item><title>젠볼 · 금빛 싱잉볼 소리로 잠시 쉬어 가요</title><link>https://misebear.github.io/jejubucketlist-app-support-site/apps/zenbowl/</link><guid isPermaLink="false">com.zenbowl.app-rest-preview-20261215</guid><pubDate>Tue, 15 Dec 2026 07:10:00 +0900</pubDate><description>한 번의 터치로 싱잉볼을 울려 보세요. 광고 없이 오프라인에서도 들을 수 있습니다. 화면을 꺼도 이어지는 15분의 ‘누워서 쉬기’는 순차 제공 중입니다.
+
+쇼츠에서 미리 듣기 https://youtube.com/shorts/VnNbMZhYndo
+
+Google Play https://play.google.com/store/apps/details?id=com.zenbowl.app
+
+English https://misebear.github.io/jejubucketlist-app-support-site/apps/zenbowl/en/</description></item><item><title>텔레그래프 - 영상 대본 텔레프롬프터</title><link>https://misebear.github.io/jejubucketlist-app-support-site/apps/telegraph/</link><guid isPermaLink="true">https://misebear.github.io/jejubucketlist-app-support-site/apps/telegraph/</guid><pubDate>Sat, 12 Dec 2026 11:30:00 +0900</pubDate><description>대본은 렌즈 옆에. 시선은 카메라에. 유튜브·쇼츠·강의용 대본 스크롤을 웹에서 바로 체험해 보세요.
 
 추천 대상: 유튜브, 숏폼, 강의와 발표 영상을 촬영하는 사용자
 
@@ -135,13 +141,7 @@
 
 추천 대상: 영상 레시피를 실제 장보기와 요리에 활용하려는 사용자
 
-주요 기능: 영상 링크 분석, 재료와 분량 정리, 장보기 목록</description></item><item><title>젠볼 - 싱잉볼 명상</title><link>https://misebear.github.io/jejubucketlist-app-support-site/apps/zenbowl/</link><guid isPermaLink="true">https://misebear.github.io/jejubucketlist-app-support-site/apps/zenbowl/</guid><pubDate>Wed, 26 Aug 2026 00:00:00 +0900</pubDate><description>싱잉볼 사운드와 타이머로 짧은 휴식과 명상 루틴을 만드는 앱
-
-추천 대상: 집중 전이나 잠들기 전에 차분한 소리를 원하는 사용자
-
-주요 기능: 싱잉볼 사운드, 명상 타이머, 햅틱과 시각 반응
-
-휴식용 사운드 앱이며 의료 치료나 수면 개선을 보장하지 않습니다.</description></item><item><title>찍으면 중국어 - 학습지 OCR 복습</title><link>https://misebear.github.io/jejubucketlist-app-support-site/apps/picchina/</link><guid isPermaLink="true">https://misebear.github.io/jejubucketlist-app-support-site/apps/picchina/</guid><pubDate>Wed, 26 Aug 2026 00:00:00 +0900</pubDate><description>중국어 학습지를 촬영해 글자를 정리하고 다시 복습하는 OCR 학습 앱
+주요 기능: 영상 링크 분석, 재료와 분량 정리, 장보기 목록</description></item><item><title>찍으면 중국어 - 학습지 OCR 복습</title><link>https://misebear.github.io/jejubucketlist-app-support-site/apps/picchina/</link><guid isPermaLink="true">https://misebear.github.io/jejubucketlist-app-support-site/apps/picchina/</guid><pubDate>Wed, 26 Aug 2026 00:00:00 +0900</pubDate><description>중국어 학습지를 촬영해 글자를 정리하고 다시 복습하는 OCR 학습 앱
 
 추천 대상: 종이 학습지와 교재 내용을 휴대폰에서 복습하려는 학습자
 
