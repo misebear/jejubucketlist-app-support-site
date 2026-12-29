@@ -42,3 +42,5 @@ Production Android app features and support pages.
 - 해적룰렛 STAB!: https://misebear.github.io/jejubucketlist-app-support-site/apps/stab/
 - 헬스스택 - 보충제 루틴 기록: https://misebear.github.io/jejubucketlist-app-support-site/apps/healthstack/
 - Simple Compass / 심플 나침반: https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/ (한국어: https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/ko/)
+- Simple Magnifier / 심플 돋보기: https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-magnifier/ (한국어: https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-magnifier/ko/)
+- Simple Level / 심플 수평계: https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-level/ (한국어: https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-level/ko/)
