@@ -3,3 +3,7 @@ Allow: /
 
 Sitemap: https://misebear.github.io/jejubucketlist-app-support-site/sitemap.xml
 Sitemap: https://misebear.github.io/jejubucketlist-app-support-site/apps/rss.xml
+Sitemap: https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-level/sitemap.xml
+Sitemap: https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-magnifier/sitemap.xml
+Sitemap: https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-ruler/sitemap.xml
+Sitemap: https://misebear.github.io/jejubucketlist-app-support-site/apps/quick-tools/sitemap.xml

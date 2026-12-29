@@ -45,3 +45,11 @@ Production Android app features and support pages.
 - Simple Magnifier / 심플 돋보기: https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-magnifier/ (한국어: https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-magnifier/ko/)
 - Simple Level / 심플 수평계: https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-level/ (한국어: https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-level/ko/)
 - Simple Ruler / 심플 자: https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-ruler/ (한국어: https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-ruler/ko/)
+
+## Everyday Android tools
+
+- 12 languages, 24-second screen guides and interactive examples: https://misebear.github.io/jejubucketlist-app-support-site/apps/quick-tools/
+- Simple Level / 심플 수평계 — [Video](https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-level/watch/) · [Shelf slope and height calculator](https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-level/slope-calculator/)
+- Simple Magnifier / 심플 돋보기 — [Video](https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-magnifier/watch/) · [Practise reading a coffee label](https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-magnifier/reading-guide/)
+- Simple Ruler / 심플 자 — [Video](https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-ruler/watch/) · [Convert an angle to the rest of a turn](https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-ruler/angle-calculator/)
+<!-- end quick tools -->
