@@ -34,6 +34,9 @@ Production Android app features and support pages.
 - 쿠팡 검색 - 뜰사이트 상품 AI 진단: https://misebear.github.io/jejubucketlist-app-support-site/apps/tteulsite/
 - 타임 트레이더: https://misebear.github.io/jejubucketlist-app-support-site/apps/time-trader/
 - 텔레그래프 - 영상 대본 텔레프롬프터: https://misebear.github.io/jejubucketlist-app-support-site/apps/telegraph/
+  - 쇼츠·자기소개 대본 읽는 시간 계산기 https://misebear.github.io/jejubucketlist-app-support-site/apps/telegraph/timer/
+  - 30초 사용 영상과 촬영 순서 https://misebear.github.io/jejubucketlist-app-support-site/apps/telegraph/watch/
+  - 촬영 대본 예시 3편 https://misebear.github.io/jejubucketlist-app-support-site/apps/telegraph/scripts/
 - 토닥로그 - 함께 쓰는 반려동물 돌봄 기록: https://misebear.github.io/jejubucketlist-app-support-site/apps/todaklog/
 - 톡픽 - 싫은 말 끄고 필요한 톡만: https://misebear.github.io/jejubucketlist-app-support-site/apps/tokpick/
 - 해적룰렛 STAB!: https://misebear.github.io/jejubucketlist-app-support-site/apps/stab/
